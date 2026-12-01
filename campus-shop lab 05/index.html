@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Campus Stationery</title>
+</head>
+
+<body>
+  <header>
+    <h1>Campus Stationery</h1>
+    <p>Order online. Collect at the counter.</p>
+    <nav>
+
+      <a href="index.html">Shop</a>
+
+      <a href="about.html">About Us</a>
+  </header>
+  <section id="products">
+    <h2>Today's Products</h2>
+
+
+
+
+
+
+
+    <div class="product-grid">
+
+      <article class="item">
+        <span class="icon" role="img" aria-label="Notebook">📒</span>
+        <h3>Notebook</h3>
+        <p class="price">¥12</p>
+        <button class="add" data-name="Notebook" data-price="12">Add</button>
+      </article>
+
+      <article class="item">
+        <span class="icon" role="img" aria-label="Three Pens">🖊️</span>
+        <h3>Pen(3)</h3>
+        <p class="price">¥6</p>
+        <button class="add" data-name="Pen(3)" data-price="6">Add</button>
+      </article>
+
+      <article class="item">
+        <span class="icon" role="img" aria-label="Ruler">📏</span>
+        <h3>Backpack</h3>
+        <p class="price">¥8</p>
+        <button class="add" data-name="Ruler" data-price="8">Add</button>
+      </article>
+
+      <article class="item">
+        <span class="icon" role="img" aria-label="Printer">🖨️</span>
+        <h3>Printing(50 pages)</h3>
+        <p class="price">¥15</p>
+        <button class="add" data-name="Printing(50 pages)" data-price="15">Add</button>
+      </article>
+
+    </div>
+    <section id="order">
+      <h2>Your Order</h2>
+      <ul id="order-list">
+        <li class="empty">Nothing added yet.</li>
+      </ul>
+      <p class="total">Total: ¥<span id="total">0</span></p>
+      <form id="order-form">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" required>
+
+        <label for="pickup">Pick-up time</label>
+        <select id="pickup">
+          <option value="">Choose a time</option>
+          <option>12:00</option>
+          <option>12:15</option>
+          <option>12:30</option>
+          <option>12:45</option>
+        </select>
+        <button type="submit">Place Order</button>
+      </form>
+      <p id="message" class="message" hidden></p <footer>
+      <p>Campus Stationery, Library ground floor ; Open 8:30 to 17:30</p>
+      </footer>
+</body>
+
+</html>
