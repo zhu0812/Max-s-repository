@@ -1,0 +1,9 @@
+# files Git must never track
+
+fake-secret.txt
+
+secret-notes.txt
+
+*.env
+
+passwords.txt
